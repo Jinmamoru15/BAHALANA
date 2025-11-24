@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 202502903953b7d4d84a14f3916a17e4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - backgroundMusic: {fileID: 8300000, guid: df7b001703021c044a337c6e22036743, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

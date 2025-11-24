@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: cb93e18709841574888ca778559f3bc2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Projectile: {instanceID: 0}
+  - destructionVFX: {instanceID: 0}
+  - hitEffect: {instanceID: 0}
+  - explosionSound: {fileID: 8300000, guid: 66c564699acc5c8459acac0ae7d16f12, type: 3}
+  - parentWave: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
